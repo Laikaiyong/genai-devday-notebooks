@@ -135,7 +135,7 @@ def get_llm(provider: str):
         )
     elif provider == "google":
         return ChatGoogleGenerativeAI(
-            model="gemini-2.5-pro",
+            model="gemini-3.8-flash",
             temperature=0,
             max_tokens=MAX_TOKENS,
         )
