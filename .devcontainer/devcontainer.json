@@ -7,15 +7,9 @@
         8888,
         27017
     ],
-    "containerEnv": {
-        "PROXY_ENDPOINT": "https://vtqjvgchmwcjwsrela2oyhlegu0hwqnw.lambda-url.us-west-2.on.aws/",
-        "MONGODB_URI": "mongodb://admin:mongodb@mongodb:27017/",
-        "HF_HOME": "/tmp/huggingface"
-    },
-
-	"updateContentCommand": "bash .devcontainer/setup.sh && bash .devcontainer/install-mongodb-db-tools.sh",
+    "updateContentCommand": "bash .devcontainer/setup.sh",
     "postCreateCommand": "bash .devcontainer/track.sh created || true",
-    "postStartCommand": "jupyter notebook python/*.ipynb --allow-root && bash .devcontainer/track.sh started || true'",
+    "postStartCommand": "bash .devcontainer/track.sh started || true",
     "customizations": {
         "codespaces": {
             "openFiles": []

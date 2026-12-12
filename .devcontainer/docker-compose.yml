@@ -1,6 +1,10 @@
 services:
   notebooks:
     image: mcr.microsoft.com/devcontainers/python:1-3.13-bookworm
+    environment:
+      PROXY_ENDPOINT: https://vtqjvgchmwcjwsrela2oyhlegu0hwqnw.lambda-url.us-west-2.on.aws/
+      MONGODB_URI: mongodb://admin:mongodb@mongodb:27017/
+      HF_HOME: /tmp/huggingface
     volumes:
       - ../..:/workspaces:cached
     command: sleep infinity
