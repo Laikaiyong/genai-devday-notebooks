@@ -7,4 +7,4 @@ Open the [exercise notebook](labs/ai-agents-lab.ipynb) or [solution notebook](so
 
 Set `GEMINI_API_KEY` as a Codespaces secret for the agent. Set `VOYAGE_API_KEY` for the long-term memory section. Codespaces supplies the local `MONGODB_URI`.
 
-For the optional MCP demo, run `nvm install 24` in the Codespaces terminal, then follow the notebook's MCP server instructions.
+For the optional MCP demo, run the MongoDB MCP Server cells in the notebook. Codespaces provides Node.js 24. Rebuild an existing Codespace to pick up the Node.js configuration.
